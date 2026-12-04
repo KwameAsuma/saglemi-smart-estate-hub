@@ -460,6 +460,7 @@ docker/                  (D3) Dockerfile, Mosquitto broker config
 docs/                    shared by both semesters
   PROJECT-OVERVIEW.md    the whole project in plain language
   CONTRIBUTING.md        how the team works
+  team-setup.md          each member's tools check (first contribution)
   final-report-outline.md
 semester-1/docs/         Semester 1 deliverables, task checklist, wireshark/ captures
 semester-2/docs/         Semester 2 deliverables, task checklist

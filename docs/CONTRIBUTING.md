@@ -26,10 +26,10 @@ then the [README](../README.md) to get it running.
 ## 2. One-time setup
 
 ```powershell
-git clone https://github.com/<owner>/saglemi-smart-estate.git
+git clone https://github.com/KwameAsuma/saglemi-smart-estate-hub.git
 ```
 ```powershell
-cd saglemi-smart-estate
+cd saglemi-smart-estate-hub
 ```
 ```powershell
 python -m venv .venv
