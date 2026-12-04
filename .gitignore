@@ -1,0 +1,46 @@
+# This repository is PUBLIC: anything committed can be read by anyone, forever.
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local databases (the real DB lives on the Docker volume)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+
+# Secrets and local configuration (none are needed; never commit them)
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Wireshark captures ARE committed (Deliverable 3), so *.pcap is not ignored.
+
+# Project synopsis and other signed documents: signatures and personal data, keep local
+Project_Synopsis_*.pdf
+*.signed.pdf

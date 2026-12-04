@@ -1,0 +1,5 @@
+# Force LF so scripts and configs work inside Linux containers.
+* text=auto eol=lf
+*.pcap binary
+*.pdf binary
+*.png binary
