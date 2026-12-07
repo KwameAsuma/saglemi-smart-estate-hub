@@ -7,7 +7,7 @@ branch and open a pull request: this is everyone's first contribution to the rep
 |---|---|---|---|---|---|---|---|
 | Kwame Adom Asuma-Perprem | KwameAsuma | 3.14.0 | 2.52.0 | 29.10.1 | 4.6.10 | yes | 2026-12-04 |
 | Wede Kelvin Sena | kwsena | 3.14.0 | 2.55.0 | 29.10.1 | 4.6.10 | yes | 2026-12-05 |
-| Emmanuel Amuzu | EmmaTech18 | | | | | | |
+| Emmanuel Amuzu | EmmaTech18 | 3.14.0 | 2.56.1 | 29.10.1 | 5.0.0 | yes | 2026-12-06 |
 
 ## Finding your versions
 
