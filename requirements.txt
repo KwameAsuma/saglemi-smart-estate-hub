@@ -1,0 +1,9 @@
+# Pinned versions verified to install and run on Python 3.14 (Dec 2026).
+# The Docker image uses the same Python version (python:3.14-slim).
+paho-mqtt==2.2.0
+aiocoap==0.4.17
+fastapi==0.165.0
+uvicorn==0.55.0
+httpx==0.29.0
+pymodbus==3.16.2
+pytest==9.2.0

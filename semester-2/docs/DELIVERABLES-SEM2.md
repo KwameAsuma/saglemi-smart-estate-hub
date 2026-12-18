@@ -30,11 +30,11 @@ Each experiment is **repeated several times and reported with its average and sp
 | # | Deliverable | Owner | Done when (from the synopsis) | Evidence to produce |
 |---|---|---|---|---|
 | 4 | Streamlit estate operations dashboard | Wede | Normalised data from all four subsystems shown in a single view | `semester-2/dashboard/app.py`, `dashboard` service in Compose (port 8501), screenshots |
-| - | Experiment harness (shared by 5a-5d) | Emmanuel | Any experiment runs unattended from one command and saves CSVs | `semester-2/experiments/run_experiment.py`, `analyse.py` |
+| - | Experiment harness (shared by 5a-5d) | Emmanuel (analysis: Wede) | Any experiment runs unattended from one command and saves CSVs | `semester-2/experiments/run_experiment.py`, `analyse.py` |
 | 5a | Translation latency | Emmanuel | Time from a reading's creation at a virtual device to its storage in SQLite, measured for each protocol using timestamps | `semester-2/experiments/results/latency/`, mean and spread per protocol, plots |
 | 5b | Device scaling | Emmanuel | Device count increased in steps while latency, throughput and gateway CPU and memory use are recorded | `semester-2/experiments/results/scaling/`, plots, `docker stats` figures |
 | 5c | Mixed-frequency data consistency | Wede | Subsystems report at different rates; out-of-order and duplicate messages are injected; the share handled correctly by the gateways is measured | `semester-2/experiments/results/consistency/`, injected vs detected tables |
-| 5d | Centralised vs distributed gateways | Kwame | One gateway serving all four protocols compared with one gateway per subsystem on latency, scalability and fault isolation | `src/gateways/gw_central.py`, Compose profile for it, `semester-2/experiments/results/architecture/` |
+| 5d | Centralised vs distributed gateways | Kwame (gateway: Emmanuel) | One gateway serving all four protocols compared with one gateway per subsystem on latency, scalability and fault isolation | `src/gateways/gw_central.py`, Compose profile for it, `semester-2/experiments/results/architecture/` |
 | 6 | Documentation, repository, final report | Kwame (editor), everyone (own sections) | Technical documentation, the source code repository and the final year project report | Final report following `docs/final-report-outline.md`, README/docs up to date, final GitHub version |
 
 ## Timeline (synopsis, Semester 2)

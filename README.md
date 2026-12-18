@@ -130,9 +130,9 @@ started once all mandatory tasks for that milestone are done.
 
 | Name | Index number | Role |
 |---|---|---|
-| **Kwame Adom Asuma-Perprem** | 7266023 | Team lead; shared core and data contract; MQTT; centralised gateway; report editor |
-| **Wede Kelvin Sena** | 7284323 | CoAP and HTTP subsystems; Wireshark analysis; dashboard; consistency experiment |
-| **Emmanuel Amuzu** | 7263323 | Modbus TCP subsystem; Docker deployment and architecture docs; experiment harness; latency and scaling experiments |
+| **Kwame Adom Asuma-Perprem** | 7266023 | Team lead; shared core and data contract; MQTT; centralised vs distributed experiment; report editor |
+| **Wede Kelvin Sena** | 7284323 | CoAP and HTTP subsystems; Wireshark analysis; dashboard; consistency experiment; results analysis |
+| **Emmanuel Amuzu** | 7263323 | Modbus TCP subsystem; Docker deployment and architecture docs; centralised gateway; experiment harness; latency and scaling experiments |
 
 ### Responsibilities and ownership
 
@@ -152,7 +152,9 @@ unit test, its Wireshark capture and screenshot, and the report section about it
 | Streamlit dashboard (D4) | Wede | Kwame | 2 | `semester-2/dashboard/` |
 | Consistency experiment (D5c) | Wede | Emmanuel | 2 | `semester-2/experiments/results/consistency/` |
 | Experiment harness, latency (D5a) and scaling (D5b) experiments | Emmanuel | Wede | 2 | `semester-2/experiments/` |
-| Centralised gateway and architecture experiment (D5d) | Kwame | Emmanuel | 2 | `src/gateways/gw_central.py`, `semester-2/experiments/results/architecture/` |
+| Results analysis (tables and plots) | Wede | Emmanuel | 2 | `semester-2/experiments/analyse.py` |
+| Centralised gateway | Emmanuel | Kwame | 2 | `src/gateways/gw_central.py` |
+| Architecture experiment (D5d) | Kwame | Emmanuel | 2 | `semester-2/experiments/results/architecture/` |
 | Final report (D6) | Kwame (editor), all (own sections) | all | 2 | report, `docs/` |
 
 ### Workload balance
@@ -161,7 +163,7 @@ Work was split from the synopsis objectives and deliverables. Effort is in relat
 
 | Work package | Points | Kwame | Wede | Emmanuel |
 |---|---|---|---|---|
-| Project setup and planning | 3 | 3 | | |
+| Project setup and planning (both semesters) | 4 | 4 | | |
 | Canonical schema + shared writer + store tests | 8 | 8 | | |
 | MQTT subsystem (device, broker config, gateway, test, capture) | 5 | 5 | | |
 | CoAP subsystem (device, gateway, test, capture) | 8 | | 8 | |
@@ -170,19 +172,22 @@ Work was split from the synopsis objectives and deliverables. Effort is in relat
 | Modbus TCP subsystem (device, register map, gateway, test, capture) | 8 | | | 8 |
 | Docker Compose deployment, scaling and fault checks | 5 | | | 5 |
 | Architecture document and run guide | 3 | | | 3 |
-| **Semester 1 subtotal** | **48** | **16** | **16** | **16** |
+| Requirements and literature review (Phase 2) | 8 | 3 | 3 | 2 |
+| **Semester 1 subtotal** | **57** | **20** | **19** | **18** |
 | Streamlit dashboard (D4) | 10 | | 10 | |
-| Experiment harness | 5 | | | 5 |
+| Experiment harness | 4 | | | 4 |
+| Results analysis | 1 | | 1 | |
+| Centralised gateway | 4 | | | 4 |
 | Latency experiment (D5a) | 4 | | | 4 |
 | Scaling experiment (D5b) | 5 | | | 5 |
 | Consistency experiment (D5c) | 5 | | 5 | |
-| Centralised gateway + architecture experiment (D5d) | 8 | 8 | | |
-| Report editing and final documentation (D6) | 5 | 5 | | |
+| Architecture experiment (D5d) | 5 | 5 | | |
+| Report editing and final documentation (D6) | 4 | 4 | | |
 | Literature review (each writes their own protocols and experiment) | 3 | 1 | 1 | 1 |
-| **Semester 2 subtotal** | **45** | **14** | **16** | **15** |
-| **Total** | **93** | **30** | **32** | **31** |
+| **Semester 2 subtotal** | **45** | **10** | **17** | **18** |
+| **Total** | **102** | **30** | **36** | **36** |
 
-The lead's slightly lower total is balanced by coordination: running the board, check-ins,
+The lead's lower total is balanced by coordination: running the board, check-ins,
 reviews and supervisor updates. Everyone also reviews pull requests, writes the report
 sections on their own parts and presents them at the defence.
 
