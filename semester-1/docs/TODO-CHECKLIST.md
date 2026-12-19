@@ -18,9 +18,9 @@ Owners: **K** = Kwame Adom Asuma-Perprem (lead), **W** = Wede Kelvin Sena, **E**
 - [ ] All: Read the README, [PROJECT-OVERVIEW.md](../../docs/PROJECT-OVERVIEW.md) and [CONTRIBUTING.md](../../docs/CONTRIBUTING.md)
 
 ### 2. Requirements and schema design (S1 W1-4)
-- [ ] K: Write `docs/schema.md`: canonical record fields, units per metric, device ID format, latency definitions, duplicate and out-of-order rules
+- [x] K: Write `docs/schema.md`: canonical record fields, units per metric, device ID format, latency definitions, duplicate and out-of-order rules
 - [ ] W, E: Review `docs/schema.md` for your protocols (can every one of your metrics and timestamps fit?) and approve the PR
-- [ ] K: `src/db/schema.sql` (`readings` with the unique index, `ingest_log`)
+- [x] K: `src/db/schema.sql` (`readings` with the unique index, `ingest_log`)
 - [x] K: `requirements.txt` with pinned versions, `pytest.ini`
 - [ ] Each owner, short spike: run your protocol library's "hello world" (W: aiocoap server and client **inside Docker**; E: PyModbus server and client; K: paho-mqtt against Mosquitto; W: FastAPI + httpx). Write down any surprises in the issue.
 
