@@ -24,6 +24,7 @@ perform.
 3. [Team members and roles](#3-team-members-and-roles)
 4. [Tools and stack](#4-tools-and-stack)
 5. [Main architecture](#5-main-architecture)
+   - [Requirements and literature review](#requirements-and-literature-review)
 6. [Risk register](#6-risk-register)
 7. [Feasibility report](#7-feasibility-report)
 8. [Plan and timeline](#8-plan-and-timeline)
@@ -312,6 +313,16 @@ change settings, not code.
   what lets the dashboard compare them.
 - **Semester 2, experiment 5d:** the per-protocol gateways (distributed) will be compared with
   one centralised gateway process running all four collectors, using the same decoders and writer.
+
+### Requirements and literature review
+
+Each subsystem's requirements, derived from the protocol standards and the IoT literature,
+are in [docs/requirements-and-literature/](docs/requirements-and-literature/README.md):
+[MQTT environmental stations](docs/requirements-and-literature/env-mqtt.md),
+[CoAP water stations](docs/requirements-and-literature/water-coap.md),
+[Modbus TCP power meters](docs/requirements-and-literature/power-modbus.md),
+[HTTP gate monitors](docs/requirements-and-literature/gate-http.md) and
+[gateways, storage and deployment](docs/requirements-and-literature/gateways-storage.md).
 
 ## 6. Risk register
 
