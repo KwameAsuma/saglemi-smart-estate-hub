@@ -25,11 +25,11 @@ Owners: **K** = Kwame Adom Asuma-Perprem (lead), **W** = Wede Kelvin Sena, **E**
 - [ ] Each owner, short spike: run your protocol library's "hello world" (W: aiocoap server and client **inside Docker**; E: PyModbus server and client; K: paho-mqtt against Mosquitto; W: FastAPI + httpx). Write down any surprises in the issue.
 
 ### 3. Shared core (S1 W3-10) (K)
-- [ ] `src/common.py`: environment-variable helpers, metric and unit table, device IDs
-- [ ] `Record` (the canonical record) and `Store.write` (the ONE writer): WAL mode, one short transaction per message, duplicates rejected by the unique index, out-of-order flagged, every message logged in `ingest_log`
-- [ ] Device sequence numbers that survive restarts (no false duplicates after a restart)
-- [ ] Fault injection helper (`DUP_RATE`, `DELAY_RATE`, `DELAY_MAX`)
-- [ ] `tests/test_store.py`: duplicates, out-of-order, device IDs preserved, several writers at once
+- [x] `src/common.py`: environment-variable helpers, metric and unit table, device IDs
+- [x] `Record` (the canonical record) and `Store.write` (the ONE writer): WAL mode, one short transaction per message, duplicates rejected by the unique index, out-of-order flagged, every message logged in `ingest_log`
+- [x] Device sequence numbers that survive restarts (no false duplicates after a restart)
+- [x] Fault injection helper (`DUP_RATE`, `DELAY_RATE`, `DELAY_MAX`)
+- [x] `tests/test_store.py`: duplicates, out-of-order, device IDs preserved, several writers at once
 - [ ] `scripts/summary.py`: rows, devices and latency per protocol
 
 ### 4. Virtual subsystem nodes (S1 W5-12)
