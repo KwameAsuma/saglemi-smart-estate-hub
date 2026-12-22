@@ -33,7 +33,7 @@ Owners: **K** = Kwame Adom Asuma-Perprem (lead), **W** = Wede Kelvin Sena, **E**
 - [ ] `scripts/summary.py`: rows, devices and latency per protocol
 
 ### 4. Virtual subsystem nodes (S1 W5-12)
-- [ ] K: MQTT environmental stations `src/devices/mqtt_env.py` + `docker/mosquitto/mosquitto.conf`
+- [x] K: MQTT environmental stations `src/devices/mqtt_env.py` + `docker/mosquitto/mosquitto.conf`
 - [ ] W: CoAP water stations `src/devices/coap_water.py`
 - [ ] E: Modbus TCP power meters `src/devices/modbus_power.py` + the register map (documented in the file)
 - [ ] W: HTTP gate monitors `src/devices/http_gate.py`
